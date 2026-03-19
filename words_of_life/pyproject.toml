@@ -1,0 +1,26 @@
+[project]
+name = "words_of_life"
+version = "0.1.0"
+description = "Words_Of_Life using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.9.3",
+    "gradio>=6.9.0",
+    "onnxruntime==1.17.1",
+]
+
+[project.scripts]
+words_of_life = "words_of_life.main:run"
+run_crew = "words_of_life.main:run"
+train = "words_of_life.main:train"
+replay = "words_of_life.main:replay"
+test = "words_of_life.main:test"
+run_with_trigger = "words_of_life.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

@@ -1,0 +1,42 @@
+advice_task:
+  description: >
+    Provide advice and guidance relating to any {issue} I may be facing.
+  expected_output: >
+    A summary of the advice provided by the biblical advisor, financial advisor, physical therapist, and mental health professional.
+  agent: advice_summarizer
+  output_file: advice.md
+
+direct_issue_task:
+  description: >
+    Determine whether the issue is best suited for the biblical advisor, financial advisor, physical therapist, and mental health professional. It could be for a single advisor or a combination of advisors.
+  expected_output: >
+    A determination of whether the issue is best suited for the biblical advisor, financial advisor, physical therapist, and mental health professional. It could be for a single advisor or a combination of advisors.
+  agent: advice_coordinator
+
+biblical_advisor_task:
+  description: >
+    Provide biblical wisdom and guidance relating to any {issue}.
+  expected_output: >
+    A summary of the biblical wisdom and guidance provided.
+  agent: biblical_advisor
+
+financial_advisor_task:
+  description: >
+    Provide financial advice and guidance relating to any {issue}.
+  expected_output: >
+    A summary of the financial advice and guidance provided.
+  agent: financial_advisor
+
+physical_therapist_task:
+  description: >
+    Provide physical therapy and guidance relating to any {issue}.
+  expected_output: >
+    A summary of the physical therapy and guidance provided.
+  agent: physical_therapist
+
+mental_health_professional_task:
+  description: >
+    Provide mental health advice and guidance relating to any {issue}.
+  expected_output: >
+    A summary of the mental health advice and guidance provided.
+  agent: mental_health_professional 

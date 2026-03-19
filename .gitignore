@@ -1,0 +1,67 @@
+# 🔐 Environment variables
+.env
+.env.*
+*.env
+
+# 📦 Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🧪 Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# 📦 Dependency / build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🧾 Logs
+*.log
+
+# 🧠 Jupyter / notebooks
+.ipynb_checkpoints/
+
+# 🧰 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 🔒 Lock files (optional – depends on your workflow)
+uv.lock
+
+# ⚙️ Python project config (optional)
+# Remove this if you WANT to track dependencies
+# pyproject.toml
+
+# 📊 Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 🚀 Runtime / temp files
+tmp/
+temp/
+
+# 🤖 AI / model artifacts (if applicable)
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# 📁 Data files (if large or sensitive)
+data/
+*.csv
+*.jsonl
+
+# 🔑 Secrets / keys
+*.pem
+*.key
+*.crt
